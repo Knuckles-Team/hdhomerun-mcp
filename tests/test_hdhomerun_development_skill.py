@@ -39,7 +39,10 @@ def test_development_skill_has_rapid_contract_and_package_binding() -> None:
         assert term in text
 
     assert "verify=False" not in text
+    assert "verify = False" not in text
     assert "--no-verify" not in text
+    assert "insecure=True" not in text
+    assert "verify=None" not in text
     package_data = project["tool"]["setuptools"]["package-data"]["hdhomerun_mcp"]
     assert "skills/**" in package_data
     assert project["project"]["entry-points"]["scion_sdk.connector"] == {
