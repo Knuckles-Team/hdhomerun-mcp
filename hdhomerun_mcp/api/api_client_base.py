@@ -47,6 +47,9 @@ class HDHomeRunApiBase:
         self.device_auth = device_auth
         self.tls_profile = tls_profile or resolve_tls_profile("hdhomerun")
         self.timeout = timeout
+
+        # Create requests session with TLS profile configuration.
+        # Timeouts are applied per-request via _get/_post (self.timeout default).
         self._session = self.tls_profile.configure_requests_session(requests.Session())
 
     def _get(self, path_or_url: str, **kwargs) -> requests.Response:
