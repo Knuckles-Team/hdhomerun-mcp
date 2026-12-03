@@ -98,3 +98,6 @@ docker/debug.Dockerfile
 docker/*.compose.yml
 hdhomerun_mcp/ontology/shapes/connector.shacl.ttl
 hdhomerun_mcp/ontology/certification.json
+
+# Spec status is computed at read time (pipelines-hook spec-status --write), never committed.
+specs/*/status.json
