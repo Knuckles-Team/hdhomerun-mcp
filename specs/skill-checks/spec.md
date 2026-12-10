@@ -1,5 +1,7 @@
 # CONN-HDHOMERUN-MCP-SKILL-CHECKS — The skill checks run on every runner
 
+Part: conn.media.hdhomerun-mcp — hdhomerun-mcp
+
 Owner: hdhomerun-mcp. Cross-repo IDs: none.
 
 ## Purpose and user stories
