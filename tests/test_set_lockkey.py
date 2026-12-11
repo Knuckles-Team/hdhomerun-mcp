@@ -2,7 +2,9 @@
 
 from unittest.mock import patch
 
+import pytest
 
+@pytest.mark.spec("CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R003")
 def test_lock_sets_the_key_and_release_presents_it(client):
     with patch.object(type(client), "set_item", return_value="") as set_item:
         key = client.set_lockkey(2, True)
