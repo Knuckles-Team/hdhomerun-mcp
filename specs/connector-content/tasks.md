@@ -8,3 +8,4 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Order is pr
 - [ ] T002 [US1] CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R002 Recording-rules source reads the served tool's own result.
 - [x] T003 [US1] CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R004 Ontology rolls up to core.
 - [x] T004 [US2] CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R005 The pack extends only the core ontology.
+- [x] T005 [US1] CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R006 Serve the scion-sdk 0.16 line: move the pin, relock, and bind the test.
