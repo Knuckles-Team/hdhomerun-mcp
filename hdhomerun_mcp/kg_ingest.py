@@ -19,8 +19,8 @@ from pathlib import Path
 from typing import Any
 
 from scion_sdk.ingest import (
-    ContractSource,
     ChangeSet,
+    ContractSource,
     Document,
     Entity,
     IngestError,
@@ -94,7 +94,7 @@ async def ingest_entities(
     )
     try:
         receipt = await service.submit(_BINDING, change_set)
-    except IngestError as e:  # noqa: BLE001 — engine/transport failure is non-fatal
+    except IngestError as e:  # engine/transport failure is non-fatal
         logger.warning("native ingest failed: %s", type(e).__name__)
         return None
     return {"nodes": receipt.affected_count, "edges": receipt.relationship_count}
@@ -124,7 +124,7 @@ async def ingest_documents(
     change_set = ChangeSet(documents=tuple(documents))
     try:
         receipt = await service.submit(_BINDING, change_set)
-    except IngestError as e:  # noqa: BLE001 — engine/transport failure is non-fatal
+    except IngestError as e:  # engine/transport failure is non-fatal
         logger.warning("native ingest failed: %s", type(e).__name__)
         return None
     return {"nodes": receipt.affected_count, "edges": receipt.relationship_count}
@@ -237,7 +237,7 @@ async def ingest_blob(
     change_set = ChangeSet(media=(asset,))
     try:
         await service.submit(_BINDING, change_set)
-    except IngestError as e:  # noqa: BLE001 — engine/transport failure is non-fatal
+    except IngestError as e:  # engine/transport failure is non-fatal
         logger.warning("native media ingest failed: %s", type(e).__name__)
         return None
     import hashlib
