@@ -78,7 +78,7 @@ def _resolve_delegated_client(
             access_token = exchange_token(
                 settings, subject_token=subject_token, http_client=http_client
             )
-        logger.info("Using OIDC delegated token", extra={"url": base_url})
+        logger.info("OIDC delegated token acquired", extra={"url": base_url})
         return ApiClientSystem(
             url=base_url, device_auth=access_token.value, tls_profile=tls_profile
         )
@@ -87,7 +87,7 @@ def _resolve_delegated_client(
             "OIDC delegation failed",
             extra={"error_type": type(e).__name__, "error_message": str(e)},
         )
-        raise RuntimeError(f"Token exchange failed: {str(e)}") from e
+        raise RuntimeError("Token exchange failed") from e
 
 
 def _resolve_fixed_credentials_client(

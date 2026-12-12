@@ -29,7 +29,7 @@ _DELEGATION_SETTINGS_ENV = {
     "ENABLE_DELEGATION": "true",
     "OIDC_TOKEN_URL": "https://idp.example.invalid/token",
     "OIDC_CLIENT_ID": "hdhomerun-mcp",
-    "OIDC_CLIENT_SECRET_REF": "env://TEST_HDHOMERUN_OIDC_SECRET_UNUSED",
+    "OIDC_CLIENT_SECRET_REF": "env://TEST_HDHOMERUN_OIDC_SECRET_UNUSED_PLACEHOLDER",
     "AUDIENCE": "https://hdhomerun.example/api",
 }
 
