@@ -24,6 +24,9 @@ from __future__ import annotations
 
 from typing import Any
 
+from scion_sdk.exceptions import ParameterError
+
+from ..media_link import with_media_link_keys
 from .api_client_base import HDHomeRunApiBase
 
 RECORDING_RULES_URL = "https://api.hdhomerun.com/api/recording_rules"
@@ -165,10 +168,28 @@ class HDHomeRunApiDvr(HDHomeRunApiBase):
         BaseURL/StorageURL/FreeSpace of the local record engine."""
         return self._get_json(f"{storage_engine_base_url.rstrip('/')}/discover.json")
 
-    def get_recorded_files(self, storage_url: str) -> Any:
+    def get_recorded_files(self, storage_url: str | None = None) -> Any:
         """GET <StorageURL> (``recorded_files.json``) — the list of recordings
-        available for playback, each including its own ``CmdURL``/``PlayURL``."""
-        return self._get_json(storage_url)
+        available for playback, each including its own ``CmdURL``/``PlayURL``.
+
+        Without ``storage_url`` the record engine at the configured device URL
+        names it in its ``discover.json``; a device with no record engine
+        refuses with a parameter error. A recorded movie also carries
+        ``MediaLinkKey``, the raw key of the media-library-link contract.
+        """
+        if storage_url is None:
+            storage_url = self._device_storage_url()
+        return with_media_link_keys(self._get_json(storage_url))
+
+    def _device_storage_url(self) -> str:
+        info = self._get_json(f"{self.require_url()}/discover.json")
+        storage_url = info.get("StorageURL") if isinstance(info, dict) else None
+        if not isinstance(storage_url, str) or not storage_url:
+            raise ParameterError(
+                "The device at the configured URL runs no record engine; "
+                "pass storage_url explicitly."
+            )
+        return storage_url
 
     def poke_record_engine(self, storage_engine_base_url: str) -> None:
         """POST <storage engine BaseURL>/recording_events.post?sync.

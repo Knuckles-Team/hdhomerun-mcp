@@ -26,6 +26,24 @@ SOURCES: tuple[Any, ...] = (
         title_field="GuideName",
     ),
     source_meta(
+        tool="hdhomerun_get_recorded_files",
+        source_id="hdhomerun-recordings",
+        record_type="Recording",
+        id_field="ProgramID",
+        records_path="",
+        edges=[
+            {
+                "relationship": "hasLinkKey",
+                "target_field": "MediaLinkKey",
+                "contract": "media-library-link",
+                "role": "peer",
+            },
+        ],
+        server="hdhomerun-mcp",
+        text_field="Synopsis",
+        title_field="Title",
+    ),
+    source_meta(
         tool="hdhomerun_list_recording_rules",
         source_id="hdhomerun-recording-rules",
         record_type="Recording",

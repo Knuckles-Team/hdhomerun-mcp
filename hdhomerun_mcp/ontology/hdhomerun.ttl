@@ -101,3 +101,17 @@
 <https://knuckles-team.github.io/ontology/connector/hdhomerun#TunerHost> rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#Server> .
 <https://knuckles-team.github.io/ontology/connector/hdhomerun#Lineup> rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#ChannelLineup> .
 <https://knuckles-team.github.io/ontology/connector/hdhomerun#Channel> rdfs:subClassOf <https://knuckles-team.github.io/ontology/core#BroadcastChannel> .
+
+:LinkKey a owl:Class ;
+    rdfs:label "link key" ;
+    rdfs:comment "The shared key node of a cross-connector join; two records that reach the same key are the same thing." ;
+    rdfs:subClassOf core:Concept .
+
+:hasLinkKey a owl:ObjectProperty ;
+    rdfs:label "has link key" ;
+    rdfs:comment """Links a :Recording of a movie to the shared media-item key node of the
+media-library-link contract: the key of its kind, normalized title and release year. A library that
+holds the same movie reaches the same key node.""" ;
+    rdfs:subPropertyOf core:sameMediaItem ;
+    rdfs:domain core:Recording ;
+    rdfs:range :LinkKey .
