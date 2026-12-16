@@ -1,0 +1,32 @@
+{
+  "topic": "hdhomerun-mcp — the connector serves its packaged content",
+  "voice": "af_heart",
+  "speed": 165,
+  "sentences": [
+    {
+      "beat": "hook",
+      "source": "README.md",
+      "text": "This repository is actively maintained - Contributions are welcome!"
+    },
+    {
+      "beat": "framing",
+      "source": "README.md",
+      "text": "hdhomerun-mcp serves its domain over MCP as an agent-connector-sdk connector."
+    },
+    {
+      "beat": "tools",
+      "source": "README.md",
+      "text": "Per-tool toggles — enable or disable each tool domain with environment switches."
+    },
+    {
+      "beat": "tools",
+      "source": "README.md",
+      "text": "Each tool is typed: pass its arguments by name."
+    },
+    {
+      "beat": "start",
+      "source": "README.md",
+      "text": "HDHOMERUN_DEVICE_AUTH: The device's DeviceAuth token (only needed for SiliconDust cloud DVR calls; rotates on reboot/firmware update — do not hardcode)."
+    }
+  ]
+}

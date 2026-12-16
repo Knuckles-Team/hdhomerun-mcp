@@ -106,3 +106,5 @@ The join properties the ontology declares for this question:
 The join properties the ontology declares for this question:
 
 - `:hasLinkKey` joins `:Recording` onto the key class `:LinkKey`, a subclass of the declared core class `core:Concept`.
+
+Cross-repo ID: PIPE-PAGES-R071 (pipelines' video hosting rule — the release-asset publication of CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R010; it resolves against pipelines' main when its hosting PR merges).
