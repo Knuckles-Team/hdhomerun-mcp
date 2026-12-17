@@ -14,3 +14,4 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Order is pr
 - [ ] T008 [US1] CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R009 Broadcast engineer agent: keep the tuners discoverable, healthy and tuned to the right channels.
 - [ ] T009 [US1] CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R010 DVR scheduler agent: record the shows people want and keep the recordings tidy.
 - [ ] T010 [US1] CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R011 HDHomeRun operator agent.
+- [ ] T011 [US1] CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R012 Every hand-written tool states its effect: read, write or destructive.
