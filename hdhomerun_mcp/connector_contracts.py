@@ -927,6 +927,7 @@ ROLES = (
 #: What each hand-written tool does: read, write (adds or edits, recoverable) or destructive
 #: (overwrites, deletes, sends, runs code or changes access); served as the tool's annotations.
 EFFECTS = {
+    "hdhomerun_discover_local_broadcast": "read",
     "hdhomerun_ingest_device": "write",
     "hdhomerun_ingest_lineup": "write",
     "hdhomerun_ingest_recording_rules": "write",
