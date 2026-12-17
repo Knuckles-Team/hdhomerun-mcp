@@ -15,3 +15,4 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Order is pr
 - [ ] T009 [US1] CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R010 DVR scheduler agent: record the shows people want and keep the recordings tidy.
 - [ ] T010 [US1] CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R011 HDHomeRun operator agent.
 - [ ] T011 [US1] CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R012 The connector declares what it provides to the core.
+- [ ] T012 [US1] CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R013 Every hand-written tool states its effect: read, write or destructive.
