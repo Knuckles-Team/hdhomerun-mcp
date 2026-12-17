@@ -48,6 +48,9 @@ The fleet operator and the engine rely on this behaviour of ``: its pack adds te
 - **FR-002**: Recording-rules source reads the served tool's own result. Rows: `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R002`.
 - **FR-003**: Ontology rolls up to core. Rows: `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R004`.
 - **FR-004**: The pack extends only the core ontology. Rows: `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R005`.
+- **FR-005**: Broadcast engineer agent: keep the tuners discoverable, healthy and tuned to the right channels. Rows: `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R009`.
+- **FR-006**: DVR scheduler agent: record the shows people want and keep the recordings tidy. Rows: `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R010`.
+- **FR-007**: HDHomeRun operator agent. Rows: `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R011`.
 
 ## Success Criteria
 
@@ -55,6 +58,9 @@ The fleet operator and the engine rely on this behaviour of ``: its pack adds te
 - **SC-002**: `tests/test_connector_sources.py::test_recording_rules_source_reads_the_served_tool_result_list`. Rows: `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R002`.
 - **SC-003**: Every packaged ontology class reaches a core class. Rows: `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R004`.
 - **SC-004**: The served Turtle declares none of the listed core terms. Rows: `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R005`.
+- **SC-005**: The prompt `hdhomerun-mcp-broadcast-engineer` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R009`.
+- **SC-006**: The prompt `hdhomerun-mcp-dvr-scheduler` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R010`.
+- **SC-007**: The prompt `hdhomerun-mcp-operator` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R011`.
 
 ## Assumptions
 
@@ -69,6 +75,9 @@ The fleet operator and the engine rely on this behaviour of ``: its pack adds te
 | FR-002 | `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R002` | [plan.md](plan.md) | T-002 | [test-spec.md](test-spec.md) |
 | FR-003 | `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R004` | [plan.md](plan.md) | T-003 | [test-spec.md](test-spec.md) |
 | FR-004 | `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R005` | plan.md Production caller chain | T-004 | tests/test_ontology_extends_core.py::test_pack_declares_no_core_term |
+| FR-005 | `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R009` | [plan.md](plan.md) | T-005 | [test-spec.md](test-spec.md) |
+| FR-006 | `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R010` | [plan.md](plan.md) | T-006 | [test-spec.md](test-spec.md) |
+| FR-007 | `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R011` | [plan.md](plan.md) | T-007 | [test-spec.md](test-spec.md) |
 
 ## Cross-connector use cases
 

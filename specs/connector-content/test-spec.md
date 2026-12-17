@@ -8,6 +8,9 @@ Governing spec: [spec.md](spec.md).
 | T-002 | `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R003` | `tests/test_set_lockkey.py::test_lock_sets_the_key_and_release_presents_it` | Locking sends a numeric key and returns it; releasing sends `none` with that key. |
 | T-003 | `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R004` | `tests/test_ontology_core_rollup.py` | Every class of every module has a path to a core class. |
 | T-004 | `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R005` | `tests/test_ontology_extends_core.py::test_pack_declares_no_core_term` | The served Turtle declares none of the listed core terms. |
+| T-005 | `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R009` | `tests/test_agent_rows.py` | The prompt `hdhomerun-mcp-broadcast-engineer` has exactly one row and the row names only tools the prompt holds. |
+| T-006 | `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R010` | `tests/test_agent_rows.py` | The prompt `hdhomerun-mcp-dvr-scheduler` has exactly one row and the row names only tools the prompt holds. |
+| T-007 | `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R011` | `tests/test_agent_rows.py` | The prompt `hdhomerun-mcp-operator` has exactly one row and the row names only tools the prompt holds. |
 
 ## Row test entries
 

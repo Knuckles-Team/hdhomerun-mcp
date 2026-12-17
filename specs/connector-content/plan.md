@@ -58,6 +58,9 @@ The repository pre-commit hooks apply: `ruff-format`, `connector-standard`, `sec
 2. `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R002`: Arbora reads the `hdhomerun-recording-rules` source declared in `hdhomerun_mcp/connector_sources.py::SOURCES` (tool=`hdhomerun_list_recording_rules`, records_path empty), served through `hdhomerun_mcp/__init__.py::connector`; the served tool is the typed `hdhomerun_list_recording_rules` client-method tool, which returns the rule list itself.
 3. `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R004`: the `hdhomerun-mcp` console script (pyproject.toml) loads the `scion_sdk.connector` entry point -> hdhomerun_mcp/__init__.py::connector -> the SDK default content registration serves the ontology modules, whose root classes extend core classes.
 4. `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R005`: the ontology loader reads `hdhomerun_mcp/ontology/` at server start; the engine imports the served pack and finds no redeclared core term.
+5. `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R009`: MCP `prompts/list` -> `hdhomerun_mcp/prompts/hdhomerun-mcp-broadcast-engineer.json` served by the SDK from the package.
+6. `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R010`: MCP `prompts/list` -> `hdhomerun_mcp/prompts/hdhomerun-mcp-dvr-scheduler.json` served by the SDK from the package.
+7. `CONN-HDHOMERUN-MCP-CONNECTOR-CONTENT-R011`: MCP `prompts/list` -> `hdhomerun_mcp/prompts/hdhomerun-mcp-operator.json` served by the SDK from the package.
 
 ## Cross-repo seams
 
